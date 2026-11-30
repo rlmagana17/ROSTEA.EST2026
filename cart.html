@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ROSTEA | Shopping Cart</title>
+    <link rel="stylesheet" href="css/main-style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body class="cart-page-layout">
+
+<header>
+    <h1>ROSTEA</h1>
+    <a href="index.html" class="img-logo">
+        <img src="assets/images/Logo_rostea.jpg" alt="ROSTEA Logo">
+    </a>
+    <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="product-catalog.html">Products</a>
+        <a href="index.html#special-offers">Special Offers</a>
+        <a href="about-us.html">About Us</a>
+        <a href="contact-us.html">Contact Us</a>
+        <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h2>My Shopping Cart</h2>
+        <p>Review your selected ROSTEA treats.</p>
+    </section>
+
+    <section class="cart-page">
+
+        <div id="cartItems">
+            <p>Your cart is currently empty.</p>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total: <span id="cartTotal">₱0.00</span></h3>
+            <button class="btn" id="checkoutButton" type="button">
+                Check Out
+            </button>
+        </div>
+
+        <p class="checkout-note" id="checkoutNote">
+            Review your items before proceeding to checkout.
+        </p>
+
+        <form id="checkoutForm" class="checkout-form" hidden>
+
+            <h2>Checkout Details</h2>
+
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" required>
+
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail" required>
+
+            <label for="customerPhone">Contact Number</label>
+            <input type="tel" id="customerPhone" required>
+
+            <label for="customerAddress">Delivery Address</label>
+            <textarea id="customerAddress" rows="3" required></textarea>
+
+            <label for="paymentMethod">Payment Method</label>
+            <select id="paymentMethod" required>
+                <option value="">Select payment method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="Cash on Pickup">Cash on Pickup</option>
+            </select>
+
+            <button type="submit" class="btn">Place Order</button>
+
+            <p id="orderMessage" aria-live="polite"></p>
+
+        </form>
+
+        <a href="product-catalog.html" class="category-btn">
+            Continue Shopping
+        </a>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 ROSTEA. A Little Bite of Happiness.</p>
+</footer>
+
+</body>
+</html>

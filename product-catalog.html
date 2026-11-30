@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>ROSTEA | Product Catalog</title>
+		<link rel="stylesheet" href="css/main-style.css" />
+		<script src="js/main.js" defer></script>
+	</head>
+	<body>
+		<header>
+			<h1>ROSTEA</h1>
+			<a href="index.html" class="img-logo">
+				<img src="assets/images/Logo_rostea.jpg" alt="ROSTEA Logo" />
+			</a>
+			<nav class="footer-links">
+				<a href="index.html">Home</a>
+				<a href="product-catalog.html">Products</a>
+				<a href="index.html#special-offers">Special Offers</a>
+				<a href="about-us.html">About Us</a>
+				<a href="contact-us.html">Contact Us</a>
+				<a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+			</nav>
+		</header>
+
+		<main>
+			<section class="page-banner">
+				<h2>Our Products</h2>
+				<p>Explore the delightful treats of ROSTEA.</p>
+			</section>
+
+			<section class="hero2 catalog-category-picker" id="categories">
+				<h1>Shop By Category</h1>
+				<p>Find your perfect treat.</p>
+
+				<div class="category-row">
+					<button
+						class="category category-filter"
+						type="button"
+						data-filter="cakes"
+						aria-pressed="false"
+					>
+						<span class="circle">
+							<img src="assets/images/Cake 3.png" alt="" />
+						</span>
+						<span class="category-title">Cakes</span>
+						<span class="category-btn">View All →</span>
+					</button>
+
+					<button
+						class="category category-filter"
+						type="button"
+						data-filter="cookies"
+						aria-pressed="false"
+					>
+						<span class="circle">
+							<img src="assets/images/cookie 1.png" alt="" />
+						</span>
+						<span class="category-title">Cookies</span>
+						<span class="category-btn">View All →</span>
+					</button>
+
+					<button
+						class="category category-filter"
+						type="button"
+						data-filter="drinks"
+						aria-pressed="false"
+					>
+						<span class="circle">
+							<img src="assets/images/Drink 6.png" alt="" />
+						</span>
+						<span class="category-title">Drinks</span>
+						<span class="category-btn">View All →</span>
+					</button>
+
+					<button
+						class="category category-filter"
+						type="button"
+						data-filter="sandwich"
+						aria-pressed="false"
+					>
+						<span class="circle">
+							<img src="assets/images/Sandwich 2.png" alt="" />
+						</span>
+						<span class="category-title">Sandwich</span>
+						<span class="category-btn">View All →</span>
+					</button>
+				</div>
+			</section>
+
+			<section class="catalog-section" id="product-catalog" aria-label="Products">
+				<div class="product-grid" id="productGrid">
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/Cake1.png" alt="Fresh Cake" />
+						<h3>Cherryblossom Cake</h3>
+						<p>
+							A Cake so fluffy and moist with Layers of cherry cream and
+							strawberry flavored cake.
+						</p>
+						<p class="product-price">₱240.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-cherry-cake"
+							data-name="Strawberry Cherry Cake"
+							data-price="240"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-cherry-cake"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/Cake 2.png" alt="Fresh Cake" />
+						<h3>Berry Sunshine Cake</h3>
+						<p>Layers of Cake with strawberry, banana, and cream in between.</p>
+						<p class="product-price">₱350.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-banana-cake"
+							data-name="Strawberry Banana Cake"
+							data-price="350"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-banana-cake"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/Cake 4.png" alt="Fresh Cake" />
+						<h3>Strawberry Cream Donut Cake</h3>
+						<p>
+							Pink donuts style bun topped with strawberry crumbs filled with
+							whipped cream and fress strawberry slices.
+						</p>
+						<p class="product-price">₱199.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-cream-donut-cake"
+							data-name="Strawberry Cream Donut Cake"
+							data-price="199"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-cream-donut-cake"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/cake 8.png" alt="Fresh Cake" />
+						<h3>Strawberry Cream Sandwhich</h3>
+						<p>
+							White bread filled with strawberry cream and fresh slices of
+							strawberries.
+						</p>
+						<p class="product-price">₱175.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-cream-sandwich-cake-8"
+							data-name="Strawberry Cream Sandwhich"
+							data-price="350"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-cream-sandwich-cake-8"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/Cake 6.png" alt="Fresh Cake" />
+						<h3>Blackberry Creamy Bun</h3>
+						<p>A delicious treat for sweet moments.</p>
+						<p class="product-price">₱350.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="blackberry-creamy-bun"
+							data-name="Blackberry Creamy Bun"
+							data-price="350"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=blackberry-creamy-bun"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cakes">
+						<img src="assets/images/cake7.png" alt="Fresh Cake" />
+						<h3>Strawberry Kiwi Cream Sandwhich</h3>
+						<p>
+							White bread filled with strawberry cream and fresh slices of
+							strawberries.
+						</p>
+						<p class="product-price">₱199.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-cream-sandwich-cake-7"
+							data-name="Strawberry Cream Sandwhich"
+							data-price="199"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-cream-sandwich-cake-7"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card">
+						<img src="assets/images/cake 3.png" alt="Fresh Pastry" />
+						<h3>Cherry on Top</h3>
+						<p>
+							A cake with a layer of red velvet crust, Cherry flavored cream,
+							Jelly layer, and a cherry on top.
+						</p>
+						<p class="product-price">₱100.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="cherry-on-top"
+							data-name="Cherry on Top"
+							data-price="90"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=cherry-on-top"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cookies">
+						<img src="assets/images/cookie 1.png" alt="Cookies" />
+						<h3>Crimson Velvet</h3>
+						<p>
+							A rich red velvet cookie topped with silky cream cheese frosting
+							and red velvet crumbs.
+						</p>
+						<p class="product-price">₱120.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="crimson-velvet"
+							data-name="Crimson Velvet"
+							data-price="120"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=crimson-velvet"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cookies">
+						<img src="assets/images/cookie 2.png" alt="Cookies" />
+						<h3>Pink Cloud</h3>
+						<p>
+							A strawberry cookie with smooth vanilla frosting and sweet pink
+							cookie crumbles.
+						</p>
+						<p class="product-price">₱120.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="pink-cloud"
+							data-name="Pink Cloud"
+							data-price="120"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=pink-cloud"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cookies">
+						<img src="assets/images/cookie 3.png" alt="Cookies" />
+						<h3>Berry Lemon Twist</h3>
+						<p>
+							A buttery lemon cookie topped with a swirl of berry and lemon
+							frosting, finished with a slice of lemon.
+						</p>
+						<p class="product-price">₱120.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="berry-lemon-twist"
+							data-name="Berry Lemon Twist"
+							data-price="120"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=berry-lemon-twist"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="cookies">
+						<img src="assets/images/cookie 4.png" alt="Cookies" />
+						<h3>Strawberry Crumble</h3>
+						<p>
+							A golden base cookie topped with luscious strawberry cream
+							frosting, crunchy cookie crumbles, and a fresh strawberry slice.
+						</p>
+						<p class="product-price">₱148.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-crumble"
+							data-name="Strawberry Crumble"
+							data-price="148"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-crumble"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="drinks">
+						<img src="assets/images/drink 1.png" alt="Refreshing Drink" />
+						<h3>Ice spanish latte</h3>
+						<p>
+							Smooth creamy espresso mixed with fresh milk and a touch of
+							sweetness.
+						</p>
+						<p class="product-price">₱95.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="ice-spanish-latte"
+							data-name="Ice spanish latte"
+							data-price="95"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=ice-spanish-latte"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="drinks">
+						<img src="assets/images/drink 3.png" alt="Refreshing Drink" />
+						<h3>Berry iced tea</h3>
+						<p>
+							A blend of fruity flavors and chilled tea, served over ice and
+							sweet tangy thirst-quencher.
+						</p>
+						<p class="product-price">₱80.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="berry-iced-tea"
+							data-name="Berry iced tea"
+							data-price="80"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=berry-iced-tea"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="drinks">
+						<img src="assets/images/drink 4.png" alt="Refreshing Drink" />
+						<h3>Cookies and cream frappe</h3>
+						<p>
+							A rich creamy chocolate -based blended drink mixed with crushed
+							chocolate cookies with whipped cream.
+						</p>
+						<p class="product-price">₱95.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="cookies-and-cream-frappe"
+							data-name="Cookies and cream frappe"
+							data-price="95"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=cookies-and-cream-frappe"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="drinks">
+						<img src="assets/images/Drink 6.png" alt="Refreshing Drink" />
+						<h3>Strawberry cream latte</h3>
+						<p>
+							A creamy milk base based drink topped with fluffy whipped cream
+							and a strawberry cookie garnish.
+						</p>
+						<p class="product-price">₱95.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-cream-latte"
+							data-name="Strawberry cream latte"
+							data-price="95"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-cream-latte"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="drinks">
+						<img src="assets/images/drink 2.png" alt="Refreshing Drink" />
+						<h3>Berry mint splash</h3>
+						<p>
+							fresh mint leaves, zesty lime, and juicy strawberries, over ice
+							with soda.
+						</p>
+						<p class="product-price">₱95.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="berry-mint-splash"
+							data-name="Berry mint splash"
+							data-price="95"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=berry-mint-splash"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="sandwich">
+						<img src="assets/images/Sandwich 1.png" alt="Sandwich" />
+						<h3>Sunrise Puff</h3>
+						<p>
+							A golden, flaky pastry wrap filled with savory bacon,
+							sunny-side-up egg, crisp lettuce, and juicy tomatoes.
+						</p>
+						<p class="product-price">₱130.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="sunrise-puff"
+							data-name="Sunrise Puff"
+							data-price="130"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=sunrise-puff"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="sandwich">
+						<img src="assets/images/Sandwich 2.png" alt="Sandwich" />
+						<h3>Strawberry French Kiss</h3>
+						<p>
+							French toast layered with fluffy whipped cream and fresh
+							strawberries, finished with a delicate dusting of powdered sugar
+						</p>
+						<p class="product-price">₱130.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="strawberry-french-kiss"
+							data-name="Strawberry French Kiss"
+							data-price="130"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=strawberry-french-kiss"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="sandwich">
+						<img src="assets/images/Sandwich 3.png" alt="Sandwich" />
+						<h3>Nordic Salmon Toast</h3>
+						<p>
+							golden toast layered with creamy cheese, smoked salmon, red onion
+							slices, and fresh dill.
+						</p>
+						<p class="product-price">₱180.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="nordic-salmon-toast"
+							data-name="Nordic Salmon Toast"
+							data-price="180"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=nordic-salmon-toast"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+
+					<article class="product-card" data-category="sandwich">
+						<img src="assets/images/Sandwich 4.png" alt="Sandwich" />
+						<h3>Cheesy Love Bites</h3>
+						<p>
+							A heart-shaped puff pastry loaded with melted cheese, mushrooms,
+							tomato sauce, and aromatic herbs.
+						</p>
+						<p class="product-price">₱180.00</p>
+						<button
+							class="btn add-to-cart"
+							data-id="cheesy-love-bites"
+							data-name="Cheesy Love Bites"
+							data-price="180"
+						>
+							Add to Cart
+						</button>
+						<a
+							href="product-details.html?product=cheesy-love-bites"
+							class="category-btn"
+							>View Details →</a
+						>
+					</article>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<p>© 2026 ROSTEA. A Little Bite of Happiness.</p>
+		</footer>
+	</body>
+</html>
